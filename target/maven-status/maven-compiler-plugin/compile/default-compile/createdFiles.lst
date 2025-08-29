@@ -1,0 +1,5 @@
+com\bajajfinserv\challenge\BajajFinservChallengeApplication.class
+com\bajajfinserv\challenge\service\WebhookService.class
+com\bajajfinserv\challenge\model\SolutionRequest.class
+com\bajajfinserv\challenge\model\WebhookRequest.class
+com\bajajfinserv\challenge\model\WebhookResponse.class
